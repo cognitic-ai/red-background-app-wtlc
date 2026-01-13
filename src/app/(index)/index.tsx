@@ -6,7 +6,7 @@ export default function IndexRoute() {
       contentInsetAdjustmentBehavior="automatic"
       style={{
         padding: 16,
-        backgroundColor: "white",
+        backgroundColor: "red",
       }}
     >
       <Text>Hello world</Text>
